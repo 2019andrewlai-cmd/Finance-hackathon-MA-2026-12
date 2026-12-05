@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --wp-bg: #f8f8f6;
+  --wp-surface: #ffffff;
+  --wp-surface-muted: #f2f2ef;
+  --wp-border: #e6e6e1;
+  --wp-ink: #14171a;
+  --wp-muted: #5c6470;
+  --wp-primary: #0f3d3e;
+  --wp-primary-hover: #0a2d2e;
+  --wp-pass: #16a34a;
+  --wp-review: #d97706;
+  --wp-fail: #dc2626;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--wp-bg);
+    color: var(--wp-ink);
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

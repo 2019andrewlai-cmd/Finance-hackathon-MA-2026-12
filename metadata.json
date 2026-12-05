@@ -1,0 +1,6 @@
+{
+  "name": "WealthPilot AI",
+  "description": "Private banking and family office multi-agent workbench coordinating client intelligence, market signals, portfolio management, risk stress testing, tax & estate checks, and deterministic compliance approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
